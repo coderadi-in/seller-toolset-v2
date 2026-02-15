@@ -10,6 +10,12 @@
 }
 
 .hero .btn {width: fit-content;}
+
+.hero .img {
+    max-width: 500px;
+    border-radius: 16px;
+    box-shadow: 0 0 10px var(--color-text-main);
+}
 /* | HERO SECTION [END] */
 
 .main .divider {
